@@ -37,7 +37,7 @@ if "pose_tracking" not in st.session_state:
     st.session_state.pose_tracking = defaultdict(lambda: {"correct": 0, "incorrect": 0})
 
 st.set_page_config(page_title="AsanaAI - Yoga Pose Classifier", layout="centered")
-st.title("🧘‍♀️ AsanaAI - Yoga Pose Classifier")
+st.title("AsanaAI - Yoga Pose Classifier")
 st.markdown("Upload a yoga pose image or use your webcam to check if it's **correct** or **incorrect**.")
 
 def extract_keypoints_from_image(image):
